@@ -1,0 +1,28 @@
+﻿# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node modules
+node_modules/
+
+# Build files
+/frontend/build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Uploads folder (for user images)
+/backend/uploads/*
+!backend/uploads/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
